@@ -1,0 +1,98 @@
+:root {
+    --warm-brown: #c07d58; /* El tono cálido del botón y texto */
+    --dark-bg: #1a1e1c;
+    --text-light: #e0e0e0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #444 !important;
+    font-weight: 500;
+}
+
+.btn-dark-custom {
+    background-color: #0f1715;
+    color: white;
+    border: none;
+}
+
+/* Hero Section con tu imagen de fondo */
+.hero-container {
+    height: 85vh;
+    margin: 0 20px;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    /* --- ESPACIO PARA TU IMAGEN DE FONDO --- */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.fw-black {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+}
+
+.text-accent {
+    color: var(--warm-brown);
+}
+
+.badge-pill {
+    display: inline-block;
+    padding: 5px 15px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* Botones Cálidos */
+.btn-warm {
+    background-color: var(--warm-brown);
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-warm:hover {
+    background-color: #a66a4a;
+    transform: translateY(-2px);
+}
+
+.btn-outline-glass {
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* El marco de la imagen derecha */
+.image-glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 40px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.image-glass-card img {
+    width: 400px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 30px;
+}
